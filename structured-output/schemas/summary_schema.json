@@ -1,0 +1,13 @@
+{
+  "name": "post_summary",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "summary": {
+        "type": "string",
+        "description": "Краткий дайджест новости в 1-2 предложения"
+      }
+    },
+    "required": ["summary"]
+  }
+}
