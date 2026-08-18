@@ -1,6 +1,0 @@
-llama-cpp-python
-pymilvus
-milvus-lite
-numpy
-httpx
-python-dotenv
